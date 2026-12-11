@@ -1,0 +1,251 @@
+:root{
+  color-scheme:light dark;
+  --ink:#1535f5; --muted:var(--ink); --soft:#e6e6e9; --rule:#1535f5; --bg:#f3f3f5;
+  --font:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;
+  --pad:clamp(20px,3vw,40px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-bottom:60px}
+body{font-family:var(--font);font-weight:400;color:var(--ink);background:var(--bg);line-height:1.25;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+em{font-style:italic}
+
+.page{position:relative;min-height:calc(100vh - 56px);padding:var(--pad) var(--pad) calc(var(--pad)*1.5)}
+.pn{position:absolute;left:var(--pad);bottom:22px;font-size:11px;font-weight:300;color:var(--muted)}
+
+.en,.lead{font-size:clamp(14px,1.05vw,16px);text-align:justify;hyphens:none}
+.es{font-size:11.5px;font-weight:300;color:var(--muted);text-align:justify;hyphens:none;line-height:1.3}
+p+p{margin-top:1.1em}
+.title{font-weight:300;font-size:clamp(40px,5vw,72px);letter-spacing:-.01em;line-height:1}
+.es-title{font-size:.42em;margin-left:.3em;letter-spacing:0}
+h3{font-size:clamp(15px,1.2vw,18px);font-weight:600;margin-bottom:.9em}
+.mt{margin-top:3em}
+
+.ph{background:var(--soft);overflow:hidden;position:relative}
+.ph img{position:absolute;inset:0}
+.ph img[hidden]{display:none}
+
+.hero{display:grid;grid-template-columns:1fr 1.55fr;grid-template-rows:auto 1fr;gap:var(--pad)}
+.hero-title{font-weight:300;font-size:clamp(64px,17vw,250px);line-height:.9;letter-spacing:-.035em;grid-column:1/-1}
+.hero-name{align-self:end;font-size:12px;font-weight:600}
+.hero-img{aspect-ratio:3/2;min-height:220px}
+
+.intro{display:grid;grid-template-columns:1.2fr 1fr;gap:calc(var(--pad)*2);align-items:center}
+.lead{font-size:clamp(28px,3.4vw,52px);font-weight:300;text-align:left;line-height:1.12;margin-bottom:1.2em}
+.intro-text .es{font-size:clamp(14px,1.2vw,18px);color:var(--ink);font-weight:300}
+.intro-text .fullname{margin-top:5em;font-size:11px}
+.portrait{aspect-ratio:.72;width:46vw;max-width:none;float:none;margin:0 0 var(--pad) auto}
+
+.index-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--pad);margin-top:clamp(40px,10vh,120px)}
+.index-grid h3{display:flex;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:.6em}
+.index-grid h3 span{font-weight:300;font-size:11px;color:var(--muted)}
+.index-grid li{list-style:none;padding:.35em 0;font-size:14px}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--pad)*2);margin-top:28px}
+.contact{display:grid;grid-template-columns:90px 1fr;row-gap:1.4em;font-size:14px}
+.contact dd{font-weight:600}
+.edu{list-style:none;padding-bottom:1.6em}
+.edu li{display:grid;grid-template-columns:1fr auto;gap:.2em 1em;margin-bottom:1.8em;font-size:14px}
+.yr{font-size:11px;font-weight:300;grid-column:1;grid-row:1}
+.city{font-size:11px;font-weight:300;grid-column:2;grid-row:1}
+.deg{grid-column:1;grid-row:2}
+.school{grid-column:2;grid-row:2}
+.edu .es{grid-column:1;grid-row:3;font-size:10.5px}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);margin-top:1.8em}
+.skills h3{font-size:clamp(17px,1.5vw,22px)}
+.skills li{list-style:none;font-size:14px;padding:.55em 0}
+
+.project{display:grid;grid-template-columns:minmax(260px,.9fr) 1.6fr;gap:calc(var(--pad)*1.5) calc(var(--pad)*2);align-content:start}
+.project .title{grid-column:1/-1;font-size:clamp(34px,4.6vw,66px)}
+.copy{display:flex;flex-direction:column;gap:2.5em}
+
+.detail{grid-template-columns:1.1fr 1fr;align-items:center}
+.detail .title{font-size:clamp(20px,2.2vw,30px)}
+.spec h4{font-weight:600;font-size:clamp(15px,1.2vw,18px);margin-bottom:.6em}
+.spec h4:not(:first-child){margin-top:2.4em}
+.spec .en{text-align:left}
+.spec hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+
+.thanks{display:flex;flex-direction:column;justify-content:center}
+.thanks .hero-title{font-size:clamp(56px,14vw,200px)}
+.thanks .alt{color:var(--muted)}
+
+.nav{position:sticky;bottom:0;z-index:10;display:flex;justify-content:flex-end;gap:clamp(24px,7vw,110px);
+  padding:14px var(--pad) calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,var(--bg) 40%);font-size:14px;font-weight:600}
+.nav a{color:var(--muted)}
+.nav a.on{color:var(--ink)}
+
+@media (max-width:820px){
+  .hero,.intro,.about-grid,.project,.detail{grid-template-columns:1fr}
+  .hero-name{order:3}
+  .index-grid,.skills{grid-template-columns:1fr 1fr}
+  .page{min-height:auto}
+  .nav{justify-content:space-between;font-size:12px;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* portada: muro de nombres */
+.names{min-height:calc(100vh - 56px);padding:var(--pad) var(--pad) calc(var(--pad)*1.5);text-align:left;display:flex;flex-direction:column}
+.names-bar{display:flex;justify-content:space-between;font-size:12px;font-weight:600;margin-bottom:clamp(24px,6vh,70px)}
+.names-list{font-weight:300;font-size:clamp(56px,13.5vw,225px);line-height:.92;letter-spacing:-.045em;flex:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.names-list a{display:block;transition:opacity .2s}
+.names-list em{font-weight:300}
+.names-list:hover a{opacity:.15}
+.names-list a:hover,.names-list a:focus-visible{opacity:1}
+.names-more{align-self:flex-start;font-size:12px;font-weight:600;margin-top:2em}
+.back{display:flex;gap:1.6em;flex:none;white-space:nowrap;font-size:12px;font-weight:600;margin-top:.7em}
+@media (hover:none){.names-list:hover a{opacity:1}}
+
+[hidden]{display:none!important}
+.names-bar a{font-weight:600}
+
+/* galerías con proporción real de cada foto */
+.gal{--g:clamp(12px,1.4vw,22px);display:flex;flex-direction:column;gap:var(--g);width:100%;max-width:var(--mw)}
+.gal.right{margin-left:auto}
+.gal.left{margin-right:auto}
+.row{display:flex;gap:var(--g);align-items:flex-start}
+.cell{min-width:0}
+.stack{display:flex;flex-direction:column;gap:var(--g)}
+.gal .ph{width:100%}
+@media (max-width:820px){.gal{max-width:none}}
+
+/* hover: las letras del título ondulan */
+.names-list .w{display:inline-block;white-space:nowrap}
+.names-list .ch{display:inline-block}
+@keyframes wave{0%,100%{transform:translateY(0)}50%{transform:translateY(-.09em)}}
+.names-list a:hover .ch,.names-list a:focus-visible .ch{animation:wave 1.1s ease-in-out infinite;animation-delay:calc(var(--i)*70ms)}
+@media (prefers-reduced-motion:reduce){.names-list a:hover .ch,.names-list a:focus-visible .ch{animation:none}}
+
+/* About: foto pequeña arriba a la derecha, antes del texto */
+.intro{display:flex;flex-direction:column;min-height:0;padding-bottom:0}
+.intro-text .fullname{margin-top:2em}
+.about{min-height:0}
+.about-grid{margin-top:0}
+
+@media (min-width:821px){.portrait{width:28vw}}
+
+/* título + Index/Next en la misma fila, sin solaparse */
+.proj-head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-start;gap:var(--pad)}
+.proj-head .title{flex:1;min-width:0}
+@media (max-width:820px){.proj-head{flex-direction:column-reverse;align-items:stretch;gap:.8em}.back{justify-content:flex-end;margin-top:0}}
+
+body{hyphens:none;-webkit-hyphens:none;overflow-wrap:normal;word-break:normal}
+
+/* palabras clave subrayadas (enlazan a la página de ese tema) */
+.tags{display:flex;flex-wrap:wrap;gap:.4em 1.3em;font-size:13px;line-height:1.2}
+.tags a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.tags a:hover{text-decoration-thickness:2px}
+.tags-p{margin-bottom:1.6em}
+.tag-label{font-size:12px;font-weight:600;margin-bottom:.5em}
+.tagpage .title{font-size:clamp(44px,7vw,110px);letter-spacing:-.035em}
+.tag-list{display:flex;flex-direction:column;align-items:flex-start;margin-top:clamp(30px,8vh,90px);font-weight:300;font-size:clamp(44px,9vw,150px);line-height:.95;letter-spacing:-.045em}
+.tag-list a{transition:opacity .2s}
+.tag-list:hover a{opacity:.15}
+.tag-list a:hover,.tag-list a:focus-visible{opacity:1}
+@media (hover:none){.tag-list:hover a{opacity:1}}
+
+/* prueba: oculta el español pero conserva su espacio (quita la clase hide-es del <body> para volver a verlo) */
+.hide-es .es{visibility:hidden}
+
+/* modo oscuro automático (según el sistema del móvil/ordenador) */
+@media (prefers-color-scheme:dark){
+  :root{--ink:#6b82ff;--rule:#6b82ff;--bg:#0e0f12;--soft:#1a1b20;--muted:var(--ink)}
+}
+
+/* foto de portada fija, abajo a la derecha, solo en el índice */
+.names-list{position:relative;z-index:1}
+.home-photo{position:fixed;right:var(--pad);bottom:calc(56px + var(--pad)*.6);width:46vw;aspect-ratio:1.623;margin:0;z-index:0;background:var(--soft)}
+.home-photo img{display:block;width:100%;height:100%;object-fit:cover}
+@media (min-width:821px){.home-photo{width:28vw}}
+
+/* galerías por sección (Objects / Modeling / Graphic): fotos en blanco y negro con el título debajo */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(150px,21vw,300px),1fr));gap:calc(var(--pad)*1.3) var(--pad);margin-top:clamp(30px,8vh,90px)}
+.card{display:block;transition:opacity .2s}
+.card .ph{aspect-ratio:4/5;width:100%}
+.card img{filter:grayscale(1)}
+.card span{display:block;margin-top:.7em;font-size:14px;font-weight:600}
+.cards:hover .card{opacity:.35}
+.card:hover,.card:focus-visible{opacity:1!important}
+@media (hover:none){.cards:hover .card{opacity:1}}
+
+/* prueba: todo en minúsculas (borra esta línea para volver a la escritura normal) */
+body{text-transform:lowercase}
+
+/* cabecera global [carlos lope] → inicio, y next / back */
+.site-head{text-align:center;padding:var(--pad) var(--pad) 0;font-size:13px;font-weight:600}
+.pager{grid-column:1/-1;display:flex;justify-content:space-between;font-size:12px;font-weight:600;margin-bottom:clamp(18px,3vh,36px)}
+
+/* el menú de abajo siempre queda al final de la pantalla, aunque la página sea corta */
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.nav{margin-top:auto}
+
+/* títulos más finos */
+.title,.hero-title,.names-list,.tag-list{font-weight:200}
+h3{font-weight:500}
+
+/* letra más fina: Helvetica Neue light en textos y ultra light en títulos */
+body{font-weight:300}
+.title,.hero-title,.names-list,.tag-list{font-weight:100}
+
+/* efecto hover más disimulado */
+.names-list:hover a{opacity:.55}
+.tag-list:hover a{opacity:.55}
+.cards:hover .card{opacity:.65}
+
+/* galerías: el nombre del proyecto va encima de la foto */
+.card{position:relative}
+.card span{position:absolute;left:0;right:0;bottom:0;margin:0;padding:2.6em .9em .8em;color:#fff;pointer-events:none;background:linear-gradient(transparent,rgba(0,0,0,.5))}
+
+/* sin cambios de opacidad al pasar el ratón; en las galerías el nombre se subraya */
+.names-list:hover a,.tag-list:hover a,.cards:hover .card{opacity:1}
+.card span{color:var(--ink);background:none;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;text-decoration-thickness:1px;transition:text-decoration-color .15s}
+.card:hover span,.card:focus-visible span{text-decoration-color:currentColor}
+
+/* portada: títulos pequeños, esparcidos por la pantalla y subrayados al pasar el ratón */
+.names-list{display:block;position:relative;flex:1;min-height:60vh;font-size:clamp(14px,1.15vw,17px);font-weight:400;line-height:1.2;letter-spacing:0;text-align:left}
+.names-list a{position:absolute;display:block;white-space:nowrap;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;text-decoration-thickness:1px;transition:text-decoration-color .15s}
+.names-list a:hover,.names-list a:focus-visible{text-decoration-color:currentColor}
+
+/* portada: los títulos se reparten por TODA la pantalla */
+.names{position:relative}
+.names-list{position:absolute;inset:0;min-height:0;flex:none}
+
+/* letra más gruesa en títulos y apartados */
+.names-list{font-weight:600}
+.title,.hero-title{font-weight:500}
+.tag-list{font-weight:600}
+h3{font-weight:700}
+
+/* los títulos aparecen cuando ya tienen su posición aleatoria */
+.names-list:not(.on) a{visibility:hidden}
+
+/* nombre dentro de un cuadradito claro para que se lea sobre cualquier foto */
+.card span{left:.7em;right:auto;bottom:.7em;padding:.45em .7em;background:var(--bg);color:var(--ink);line-height:1.2}
+
+/* cuadradito más estrecho y translúcido */
+.card span{padding:.45em .4em;background:color-mix(in srgb,var(--bg) 62%,transparent);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+
+/* nombre centrado en la foto */
+.card span{left:0;right:0;top:50%;bottom:auto;margin:0 auto;width:fit-content;max-width:calc(100% - 1.2em);transform:translateY(-50%);text-align:center}
+
+/* borde cuadrado azul alrededor de los títulos de la portada */
+.names-list a{border:1px solid var(--ink);padding:.4em .8em}
+
+/* borde azul en el cuadradito de los nombres de las galerías */
+.card span{border:1px solid var(--ink)}
+
+/* carrusel de fotos (Japan Photobook): flechas finas en el azul de la fuente */
+.carouselpage{grid-template-columns:1fr;align-content:center;justify-items:center}
+.carousel{width:min(100%,1000px);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(8px,2vw,28px)}
+.car-track{grid-column:2;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.car-track::-webkit-scrollbar{display:none}
+.car-slide{flex:0 0 100%;scroll-snap-align:center;display:flex;justify-content:center;align-items:center;height:min(70vh,720px)}
+.car-slide .ph{aspect-ratio:var(--ar);width:min(100%,calc(min(70vh,720px) * var(--ar)))}
+.car-btn{grid-row:1;background:none;border:0;color:var(--ink);cursor:pointer;padding:.6em .3em;line-height:0}
+.car-btn.prev{grid-column:1}
+.car-btn.next{grid-column:3}
+.car-btn svg{display:block;width:clamp(14px,2.2vw,24px);height:auto}
+.car-count{grid-column:2;grid-row:2;text-align:center;font-size:12px;font-weight:600;margin-top:.8em}
