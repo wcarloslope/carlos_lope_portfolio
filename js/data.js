@@ -81,7 +81,7 @@ const PROJECTS = [
 {
   id:"midi-recorder", tags:["concept", "product design", "rhino", "grasshopper", "keyshot", "rendering", "sustainable"], cover:"midi-3.jpg", section:"modeling", title:"MIDI RECORDER (concept).",
   images:["midi-1.jpg","midi-2.jpg"], ar:[1.25,1.089], layout:[[0],[1]],
-  detail:["midi-3.jpg"], dar:[0.824], dlayout:[[0]],
+  detail:["midi-3.jpeg"], dar:[0.824], dlayout:[[0]],
   en:["This project is a pocket recorder designed to capture musical ideas and voice notes in an instant. Instead of relying on screens or complex software, it lets you shape and transform sound directly with your hands through physical controls, turning sound creation into a fast, dynamic, and fun experience.",
       "Inspired by the European Product Design Awards 2026 category Consumer Electronics, it aims to show that technology can be more intuitive and user-friendly. Its primary goal is to democratize music making by removing technical barriers so anyone, regardless of experience, can express their creativity anywhere.",
       "The result is a compact, durable object built for everyday use. It blends sleek metallic finishes with a sustainable, modular approach, designed from the ground up to be an accessible, long-lasting creative companion."],
