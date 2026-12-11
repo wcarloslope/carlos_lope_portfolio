@@ -92,9 +92,9 @@ const PROJECTS = [
 },
 {
   id:"japan-photobook", tags:["photography", "editorial design", "figma", "photobook", "japan"], cover:"japan-cover.png", section:"graphic", title:"日本 PHOTOBOOK.",
-  images:["japan-cover.png"], ar:[0.772], layout:[[0]],
+  images:["japan-cover.png"], ar:[1.5], layout:[[0]],
   // carrusel de 3 fotos (sustituye a la antigua página de Resources). Sube tus fotos a assets/img/ con estos nombres.
-  carousel:["japan-carousel-1.png","japan-carousel-2.png","japan-carousel-3.png"], car:[0.772,1.5,1.5],
+  carousel:["japan-carousel-1.png","japan-carousel-2.png","japan-carousel-3.png"], car:[1.5,1.5,1.5],
   en:["This publication is a photography and editorial design project exploring Japan through an intimate, contemplative lens. Across 47 pages, the visual narrative blends color and black-and-white imagery, contrasting urban energy with quiet landscapes and everyday details.",
       "The layout design features clean grids and double-page spreads that allow each photograph to breathe while maintaining a seamless flow of color, light, and texture. Rather than a travel log, it stands as an author-driven editorial art book."],
   es:["Esta publicación es un proyecto de fotografía y diseño editorial que explora Japón a través de una mirada íntima y contemplativa. A lo largo de sus 47 páginas, la narrativa combina imágenes en color y blanco y negro que contrastan el pulso urbano de las ciudades con la serenidad de los paisajes y escenas cotidianas.",
