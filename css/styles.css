@@ -37,7 +37,7 @@ h3{font-size:clamp(15px,1.2vw,18px);font-weight:600;margin-bottom:.9em}
 .lead{font-size:clamp(28px,3.4vw,52px);font-weight:300;text-align:left;line-height:1.12;margin-bottom:1.2em}
 .intro-text .es{font-size:clamp(14px,1.2vw,18px);color:var(--ink);font-weight:300}
 .intro-text .fullname{margin-top:5em;font-size:11px}
-.portrait{aspect-ratio:.72;width:46vw;max-width:none;float:none;margin:0 0 var(--pad) auto}
+.portrait{aspect-ratio:2048/1152;width:56vw;max-width:none;float:none;margin:0 0 var(--pad) auto}
 
 .index-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--pad);margin-top:clamp(40px,10vh,120px)}
 .index-grid h3{display:flex;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:.6em}
@@ -125,7 +125,7 @@ h3{font-size:clamp(15px,1.2vw,18px);font-weight:600;margin-bottom:.9em}
 .about{min-height:0}
 .about-grid{margin-top:0}
 
-@media (min-width:821px){.portrait{width:28vw}}
+@media (min-width:821px){.portrait{width:34vw}}
 
 /* título + Index/Next en la misma fila, sin solaparse */
 .proj-head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-start;gap:var(--pad)}
@@ -249,3 +249,15 @@ h3{font-weight:700}
 .car-btn.next{grid-column:3}
 .car-btn svg{display:block;width:clamp(14px,2.2vw,24px);height:auto}
 .car-count{grid-column:2;grid-row:2;text-align:center;font-size:12px;font-weight:600;margin-top:.8em}
+
+/* selector de idioma arriba a la derecha */
+.site-head{position:relative}
+.lang{position:absolute;right:var(--pad);top:calc(var(--pad) - .45em);font-size:13px;font-weight:600}
+.lang::after{content:"▾";position:absolute;right:.6em;top:50%;transform:translateY(-50%);pointer-events:none;font-size:11px}
+.lang select{appearance:none;-webkit-appearance:none;background:transparent;color:var(--ink);border:1px solid var(--ink);border-radius:0;font:inherit;text-transform:none;line-height:1.2;padding:.35em 1.9em .35em .7em;cursor:pointer}
+.lang select option{background:var(--bg);color:var(--ink)}
+:lang(zh){font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+:lang(ja){font-family:"Helvetica Neue","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans CJK JP",sans-serif}
+
+/* About: sin hueco extra entre la foto y el texto */
+.intro{gap:0}
