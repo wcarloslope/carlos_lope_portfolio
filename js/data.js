@@ -1,9 +1,9 @@
 // Contenido de los proyectos. Para añadir uno nuevo, copia un bloque y cambia los textos.
-// section: "objects" | "modeling" | "graphic" — images: archivos dentro de assets/img/
+// section: "projects" | "books" — images: archivos dentro de assets/img/
 // coverPos / coverAr (opcionales): encuadre de la foto en la galería. coverPos = "izquierda% arriba%" (0% = pegada a la izquierda, 100% = a la derecha); coverAr = proporción ancho/alto del recuadro
 const PROJECTS = [
 {
-  id:"aulkia", tags:["furniture", "mdf", "cnc", "sculpture", "rhino", "product design"], cover:"aulkia-2.jpg", section:"objects", title:"AULKIA.",
+  id:"aulkia", tags:["furniture", "mdf", "cnc", "sculpture", "rhino", "product design"], cover:"aulkia-2.jpg", section:"projects", title:"AULKIA.",
   images:["aulkia-1.jpg","aulkia-2.jpg","aulkia-3.jpg"], ar:[0.413,0.807,0.962], layout:[[0,[1,2]]],
   detail:["aulkia-4.jpg"], dar:[0.851], dlayout:[[0]],
   en:["AULKIA is a project that was born from the necessity of exploring sculpture through the material and the experience. It’s inspired by Eduardo Chillida’s work and philosophy, the way he managed to explore his art based on gravity, nature and organic forms.",
@@ -16,7 +16,7 @@ const PROJECTS = [
     resources:["Rinoceros for initial visual comunication and details, AutoCAD for layouts, cutted in CNC mill. and sandpaper machinery for final touches.","Rhinoceros para la comunicación visual inicial y los detalles, AutoCAD para los planos, y mecanizado mediante fresadora CNC y maquinaria de lijado para los acabados finales."]}
 },
 {
-  id:"metal-flower-vase", tags:["metal", "steel", "welding", "plasma cutting", "sculpture", "craft"], cover:"mfv-1.jpg", section:"objects", title:"METAL FLOWER VASE.",
+  id:"metal-flower-vase", tags:["metal", "steel", "welding", "plasma cutting", "sculpture", "craft"], cover:"mfv-1.jpg", section:"projects", title:"METAL FLOWER VASE.",
   images:["mfv-1.jpg"], ar:[1.02], layout:[[0]],
   detail:["mfv-2.jpg","mfv-3.jpg"], dar:[1.569,1.678], dlayout:[[0],[1]],
   en:["MFV explores the expressive potential of steel through a hands-on approach to material and fabrication. The project investigates how cutting, bending and joining techniques can shape the identity of an object, turning technical processes into design opportunities.",
@@ -29,8 +29,8 @@ const PROJECTS = [
     resources:["AutoCAD for initial layouts, plasma cutting for steel sheets, bending machinery for shaping, TIG and MMA welding for assembly, and sandblasting and polishing machinery for final finishes.","AutoCAD para los planos iniciales, corte por plasma para las chapas de acero, maquinaria de curvado para dar forma, soldadura TIG y MMA para el ensamblaje, y maquinaria de arenado y pulido para los acabados finales."]}
 },
 {
-  id:"cellulose", tags:["paper pulp", "jewelry", "sustainable", "recycled", "laser cutting", "craft"], cover:"cellulose-1.jpg", section:"objects", title:"CELLULOSE.",
-  images:["cellulose-1.jpg","cellulose-2.jpg","cellulose-3.jpg"], ar:[0.692,0.927,2.223], layout:[[0,1],[2]],
+  id:"cellulose", tags:["paper pulp", "jewelry", "sustainable", "recycled", "laser cutting", "craft"], cover:"cellulose-1.jpg", section:"projects", title:"CELLULOSE.",
+  images:["cellulose-1.jpg","cellulose-2.jpg","cellulose-3.jpg"], ar:[0.692,0.927,2.222], layout:[[0,1],[2]],
   detail:["cellulose-4.jpg"], dar:[1.316], dlayout:[[0]],
   en:["Cellulose is a project based on paper pulp as a sustainable material for contemporary jewelry. Its malleability, lightness, and ability to absorb pigments open up new possibilities for creating unique and expressive pieces.",
       "The resulting collection explores the relationship between geometric forms and the organic beauty of nature, creating asymmetrical patterns inspired by a “geometric garden”.",
@@ -42,7 +42,7 @@ const PROJECTS = [
     resources:["Pigments for coloration, and manual molding and drying techniques for the final pieces. Cutted in laser machinery and by hand.","Pigmentos para la coloración y técnicas manuales de moldeado y secado para las piezas finales. Cortado en cortadora láser y a mano."]}
 },
 {
-  id:"acrylic-metal-shelf", tags:["furniture", "metal", "welding", "plasma cutting", "laser cutting", "3d printing", "prototyping"], cover:"shelf-2.jpg", section:"objects", title:"ACRYLIC METAL SHELF.",
+  id:"acrylic-metal-shelf", tags:["furniture", "metal", "welding", "plasma cutting", "laser cutting", "3d printing", "prototyping"], cover:"shelf-2.jpg", section:"projects", title:"ACRYLIC METAL SHELF.",
   images:["shelf-1.jpg","shelf-2.jpg"], ar:[1.48,1.333], layout:[[0],[1]],
   detail:["shelf-3.jpg"], dar:[0.646], dlayout:[[0]],
   en:["This project explores the combination of metal and translucent materials through the development of a modular shelving structure. The design investigates how different materials, finishes and joining systems can work together to create a functional yet visually lightweight object.",
@@ -55,7 +55,7 @@ const PROJECTS = [
     resources:["Plasma cutting for the metal structure, bending machinery for shaping the steel sheets, MIG welding for assembly, laser cutting for the methacrylate shelves, radial grinding for finishing, and 3D printing for the structural connectors.","Corte por plasma para la estructura metálica, maquinaria de doblado para conformar las chapas, soldadura MIG para el ensamblaje, corte láser para las baldas de metacrilato, radial para los acabados e impresión 3D para las uniones estructurales."]}
 },
 {
-  id:"nara-table", tags:["furniture", "mdf", "cnc", "3d printing", "prototyping", "flat-pack", "product design"], cover:"nara-1.jpg", section:"objects", title:"NARA TABLE.",
+  id:"nara-table", tags:["furniture", "mdf", "cnc", "3d printing", "prototyping", "flat-pack", "product design"], cover:"nara-1.jpg", section:"projects", title:"NARA TABLE.",
   images:["nara-1.jpg","nara-2.jpg"], ar:[0.75,0.75], layout:[[0,1]],
   detail:["nara-3.jpg"], dar:[0.705], dlayout:[[0]],
   en:["Nara table explores the development of a compact side table within the design language of Woodendot, combining warm minimalism, simple geometry and an intuitive assembly system.",
@@ -68,7 +68,7 @@ const PROJECTS = [
     resources:["CNC machining for cutting and recessing the MDF, 3D printing for the structural connectors, and physical prototyping for testing the assembly system.","Mecanizado CNC para el corte y rebaje del MDF, impresión 3D para las piezas de unión estructural y prototipado físico para comprobar el sistema de ensamblaje."]}
 },
 {
-  id:"nausee", tags:["3d art", "rhino", "grasshopper", "keyshot", "rendering", "parametric"], cover:"nausee-3.jpg", section:"modeling", title:"NAUSÉE (3D art).",
+  id:"nausee", tags:["3d art", "rhino", "grasshopper", "keyshot", "rendering", "parametric"], cover:"nausee-3.jpg", section:"projects", title:"NAUSÉE (3D art).",
   images:["nausee-1.jpg","nausee-2.jpg"], ar:[1.187,1.191], layout:[[0],[1]],
   detail:["nausee-3.jpg"], dar:[1.209], dlayout:[[0]],
   en:["Nausée explores the relationship between identity, perception and existence through an experimental digital design process. Inspired by Jean-Paul Sartre’s Nausea and the ideas of existentialism.",
@@ -80,9 +80,9 @@ const PROJECTS = [
   specs:{resources:["Rhino and Grasshopper for 3D modelling and procedural form generation, physical sketch models for formal exploration, and KeyShot for digital rendering, lighting and animation.","Rhino y Grasshopper para el modelado 3D y la generación procedural de formas, maquetas físicas para la exploración formal y KeyShot para el renderizado, la iluminación y la animación digital."]}
 },
 {
-  id:"midi-recorder", tags:["concept", "product design", "rhino", "grasshopper", "keyshot", "rendering", "sustainable"], cover:"midi-3.jpg", section:"modeling", title:"MIDI RECORDER (concept).",
+  id:"midi-recorder", tags:["concept", "product design", "rhino", "grasshopper", "keyshot", "rendering", "sustainable"], cover:"midi-3.jpg", section:"projects", title:"MIDI RECORDER (concept).",
   images:["midi-1.jpg","midi-2.jpg"], ar:[1.25,1.089], layout:[[0],[1]],
-  detail:["midi-3.jpeg"], dar:[0.824], dlayout:[[0]],
+  detail:["midi-3.jpeg"], dar:[0.997], dlayout:[[0]],
   en:["This project is a pocket recorder designed to capture musical ideas and voice notes in an instant. Instead of relying on screens or complex software, it lets you shape and transform sound directly with your hands through physical controls, turning sound creation into a fast, dynamic, and fun experience.",
       "Inspired by the European Product Design Awards 2026 category Consumer Electronics, it aims to show that technology can be more intuitive and user-friendly. Its primary goal is to democratize music making by removing technical barriers so anyone, regardless of experience, can express their creativity anywhere.",
       "The result is a compact, durable object built for everyday use. It blends sleek metallic finishes with a sustainable, modular approach, designed from the ground up to be an accessible, long-lasting creative companion."],
@@ -92,10 +92,10 @@ const PROJECTS = [
   specs:{resources:["Rhino and Grasshopper for 3D modelling and procedural form generation, physical sketch models for formal exploration, and KeyShot for digital rendering, lighting and animation.","Rhino y Grasshopper para el modelado 3D y la generación procedural de formas, maquetas físicas para la exploración formal y KeyShot para el renderizado, la iluminación y la animación digital."]}
 },
 {
-  id:"japan-photobook", tags:["photography", "editorial design", "figma", "photobook", "japan"], cover:"japan-cover.png", coverPos:"6.5% 50%", coverAr:0.52, section:"graphic", title:"日本 PHOTOBOOK.",
+  id:"japan-photobook", tags:["photography", "editorial design", "figma", "photobook", "japan"], cover:"japan-cover.png", coverPos:"6.5% 50%", coverAr:0.52, section:"books", title:"日本 PHOTOBOOK.",
   images:["japan-cover.png"], ar:[1.5], layout:[[0]],
-  // carrusel de 3 fotos (sustituye a la antigua página de Resources). Sube tus fotos a assets/img/ con estos nombres.
-  carousel:["japan-carousel-1.png","japan-carousel-2.png","japan-carousel-3.png"], car:[1.5,1.5,1.5],
+  // carrusel de 3 fotos (sustituye a la antigua página de Resources)
+  carousel:["japan-carousel-1.png","japan-carousel-2.png","japan-carousel-3.png"], car:[1.339,1.339,1.339],
   en:["This publication is a photography and editorial design project exploring Japan through an intimate, contemplative lens. Across 47 pages, the visual narrative blends color and black-and-white imagery, contrasting urban energy with quiet landscapes and everyday details.",
       "The layout design features clean grids and double-page spreads that allow each photograph to breathe while maintaining a seamless flow of color, light, and texture. Rather than a travel log, it stands as an author-driven editorial art book."],
   es:["Esta publicación es un proyecto de fotografía y diseño editorial que explora Japón a través de una mirada íntima y contemplativa. A lo largo de sus 47 páginas, la narrativa combina imágenes en color y blanco y negro que contrastan el pulso urbano de las ciudades con la serenidad de los paisajes y escenas cotidianas.",
