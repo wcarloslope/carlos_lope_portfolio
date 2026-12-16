@@ -261,3 +261,6 @@ h3{font-weight:700}
 
 /* galerías en móvil: fotos más grandes y la tira pegada al final de la pantalla */
 @media (max-width:820px){.cards{--cw:64vw}}
+
+/* fotos PNG sin fondo (dbare en data.js): sin recuadro de color detrás */
+.gal.bare .ph{background:none}

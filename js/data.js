@@ -3,7 +3,7 @@
 // coverPos / coverAr (opcionales): encuadre de la foto en la galería. coverPos = "izquierda% arriba%" (0% = pegada a la izquierda, 100% = a la derecha); coverAr = proporción ancho/alto del recuadro
 const PROJECTS = [
 {
-  id:"aulkia", tags:["furniture", "mdf", "cnc", "sculpture", "rhino", "product design"], cover:"aulkia-1.jpg", section:"projects", title:"AULKIA.",
+  id:"aulkia", tags:["furniture", "mdf", "cnc", "sculpture", "rhino", "product design"], cover:"aulkia-1.jpg", coverPos:"50% 100%", section:"projects", title:"AULKIA.",
   images:["aulkia-1.jpg","aulkia-2.jpg","aulkia-3.jpg"], ar:[0.413,0.807,0.962], layout:[[0,[1,2]]],
   detail:["aulkia-4.jpg"], dar:[0.851], dlayout:[[0]],
   en:["AULKIA is a project that was born from the necessity of exploring sculpture through the material and the experience. It’s inspired by Eduardo Chillida’s work and philosophy, the way he managed to explore his art based on gravity, nature and organic forms.",
@@ -57,7 +57,7 @@ const PROJECTS = [
 {
   id:"nara-table", tags:["furniture", "mdf", "cnc", "3d printing", "prototyping", "flat-pack", "product design"], cover:"nara-1.jpg", section:"projects", title:"NARA TABLE.",
   images:["nara-1.jpg","nara-2.jpg"], ar:[0.75,0.75], layout:[[0,1]],
-  detail:["nara-3.png"], dar:[0.705], dlayout:[[0]],
+  detail:["nara-3.png"], dar:[0.772], dlayout:[[0]], dbare:true,   // dbare: PNG sin fondo, sin recuadro de color detrás
   en:["Nara table explores the development of a compact side table within the design language of Woodendot, combining warm minimalism, simple geometry and an intuitive assembly system.",
       "The final design features a circular tabletop, a curved structural frame and an intermediate shelf that provides additional storage. Throughout the development, several iterations and scale models were used to refine the proportions, reduce material consumption and adapt the design to the brand’s flat-pack philosophy.",
       "A key part of the project was the development of concealed joints that allow the table to be assembled and disassembled easily while maintaining structural stability."],
@@ -81,7 +81,7 @@ const PROJECTS = [
 },
 {
   id:"midi-recorder", tags:["concept", "product design", "rhino", "grasshopper", "keyshot", "rendering", "sustainable"], cover:"midi-1.jpeg", section:"projects", title:"MIDI RECORDER (concept).",
-  images:["midi-1.jpeg"], ar:[1.25,1.089], layout:[[0],[1]],
+  images:["midi-1.jpeg"], ar:[0.75], layout:[[0]],
   detail:["midi-3.jpeg"], dar:[0.997], dlayout:[[0]],
   en:["This project is a pocket recorder designed to capture musical ideas and voice notes in an instant. Instead of relying on screens or complex software, it lets you shape and transform sound directly with your hands through physical controls, turning sound creation into a fast, dynamic, and fun experience.",
       "Inspired by the European Product Design Awards 2026 category Consumer Electronics, it aims to show that technology can be more intuitive and user-friendly. Its primary goal is to democratize music making by removing technical barriers so anyone, regardless of experience, can express their creativity anywhere.",

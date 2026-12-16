@@ -142,7 +142,7 @@
     }
     if(p.specs){
       html+=`<section class="page project detail" data-view="${p.id}" data-sec="${p.section}" hidden>
-        ${gal(p.detail,p.dar,p.dlayout,p.title+' detalle','left')}
+        ${gal(p.detail,p.dar,p.dlayout,p.title+' detalle','left'+(p.dbare?' bare':''))}
         <div class="spec">
           ${c.m?`<h4>${tr('material')}</h4><p class="en">${c.m}</p>`:''}
           <h4>${tr('resources')}</h4><p class="en">${c.r}</p>
