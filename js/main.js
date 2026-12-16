@@ -151,7 +151,7 @@
   });
   html+=SECS.map(k=>`<section class="page gallerypage" id="${k}" data-view="${k}" hidden>
     <h2 class="title">${tr('nav.'+k)}</h2>
-    <div class="cards">${PROJECTS.filter(p=>p.section===k).map(p=>`<a class="card" href="#${p.id}"><span>${LANDING[p.id]||p.title}</span><figure class="ph"${p.coverAr?` style="aspect-ratio:${p.coverAr}"`:''}><img src="${SRC(p.cover||p.images[0])}" alt="${p.title}" style="object-position:${p.coverPos||'50% 50%'}" loading="lazy" onerror="this.hidden=true"></figure></a>`).join('')}</div></section>`).join('');
+    <div class="cards">${PROJECTS.filter(p=>p.section===k).map(p=>`<a class="card" href="#${p.id}"${p.coverAr?` style="width:calc(var(--cw)*${(p.coverAr*1.5).toFixed(3)})"`:''}><span>${LANDING[p.id]||p.title}</span><figure class="ph"${p.coverAr?` style="aspect-ratio:${p.coverAr}"`:''}><img src="${SRC(p.cover||p.images[0])}" alt="${p.title}" style="object-position:${p.coverPos||'50% 50%'}" loading="lazy" onerror="this.hidden=true"></figure></a>`).join('')}</div></section>`).join('');
   html+='<section class="page tagpage" id="tag-view" data-view="tag" hidden></section>';
   return html;
   }

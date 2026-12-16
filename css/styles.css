@@ -241,20 +241,23 @@ h3{font-weight:700}
 
 /* galerías por sección (Projects / Books): tira horizontal, fotos en blanco y negro
    y el nombre del proyecto encima a la izquierda de cada foto (solo texto, sin recuadro ni márgenes) */
-.gallerypage{display:flex;flex-direction:column}
+#content{flex:1 0 auto;display:flex;flex-direction:column}
+.gallerypage{display:flex;flex-direction:column;flex:1 0 auto;min-height:0}
 .cards{
-  --cw:clamp(160px,17vw,280px);
-  display:flex;align-items:flex-end;gap:var(--pad);
+  --cw:clamp(220px,22vw,360px);
+  display:flex;align-items:flex-end;gap:clamp(8px,1vw,14px);
   margin:auto calc(var(--pad)*-1) 0 0;padding:clamp(30px,8vh,90px) var(--pad) 0 0;
   overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;
   scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-padding-inline:var(--pad);
 }
 .cards::-webkit-scrollbar{display:none}
 .card{flex:none;width:var(--cw);display:flex;flex-direction:column;align-items:flex-start;gap:.55em}
-.card span{display:block;margin:0;padding:0;border:0;background:none;font-size:12px;font-weight:600;line-height:1.2;
+.card span{display:block;margin:0;padding:0;border:0;background:none;font-size:14px;font-weight:600;line-height:1.2;
   text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;text-decoration-thickness:1px;transition:text-decoration-color .15s}
-.card span::before{content:"\2022\00a0"}
 .card:hover span,.card:focus-visible span{text-decoration-color:currentColor}
 .card .ph{width:100%;aspect-ratio:2/3}
 .card:nth-child(even) .ph{aspect-ratio:9/10}
 .card img{filter:grayscale(1)}
+
+/* galerías en móvil: fotos más grandes y la tira pegada al final de la pantalla */
+@media (max-width:820px){.cards{--cw:64vw}}
