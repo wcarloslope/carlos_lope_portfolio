@@ -37,7 +37,7 @@ h3{font-size:clamp(15px,1.2vw,18px);font-weight:600;margin-bottom:.9em}
 .lead{font-size:clamp(28px,3.4vw,52px);font-weight:300;text-align:left;line-height:1.12;margin-bottom:1.2em}
 .intro-text .es{font-size:clamp(14px,1.2vw,18px);color:var(--ink);font-weight:300}
 .intro-text .fullname{margin-top:5em;font-size:11px}
-.portrait{aspect-ratio:2048/1152;width:56vw;max-width:none;float:none;margin:0 0 var(--pad) auto}
+.portrait{aspect-ratio:.72;width:46vw;max-width:none;float:none;margin:0 0 var(--pad) auto}
 
 .index-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--pad);margin-top:clamp(40px,10vh,120px)}
 .index-grid h3{display:flex;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:.6em}
@@ -125,7 +125,7 @@ h3{font-size:clamp(15px,1.2vw,18px);font-weight:600;margin-bottom:.9em}
 .about{min-height:0}
 .about-grid{margin-top:0}
 
-@media (min-width:821px){.portrait{width:34vw}}
+@media (min-width:821px){.portrait{width:28vw}}
 
 /* título + Index/Next en la misma fila, sin solaparse */
 .proj-head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-start;gap:var(--pad)}
@@ -161,15 +161,6 @@ body{hyphens:none;-webkit-hyphens:none;overflow-wrap:normal;word-break:normal}
 .home-photo img{display:block;width:100%;height:100%;object-fit:cover}
 @media (min-width:821px){.home-photo{width:28vw}}
 
-/* galerías por sección (Objects / Modeling / Graphic): fotos en blanco y negro con el título debajo */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(150px,21vw,300px),1fr));gap:calc(var(--pad)*1.3) var(--pad);margin-top:clamp(30px,8vh,90px)}
-.card{display:block;transition:opacity .2s}
-.card .ph{aspect-ratio:4/5;width:100%}
-.card img{filter:grayscale(1)}
-.card span{display:block;margin-top:.7em;font-size:14px;font-weight:600}
-.cards:hover .card{opacity:.35}
-.card:hover,.card:focus-visible{opacity:1!important}
-@media (hover:none){.cards:hover .card{opacity:1}}
 
 /* prueba: todo en minúsculas (borra esta línea para volver a la escritura normal) */
 body{text-transform:lowercase}
@@ -193,16 +184,10 @@ body{font-weight:300}
 /* efecto hover más disimulado */
 .names-list:hover a{opacity:.55}
 .tag-list:hover a{opacity:.55}
-.cards:hover .card{opacity:.65}
 
-/* galerías: el nombre del proyecto va encima de la foto */
-.card{position:relative}
-.card span{position:absolute;left:0;right:0;bottom:0;margin:0;padding:2.6em .9em .8em;color:#fff;pointer-events:none;background:linear-gradient(transparent,rgba(0,0,0,.5))}
 
-/* sin cambios de opacidad al pasar el ratón; en las galerías el nombre se subraya */
-.names-list:hover a,.tag-list:hover a,.cards:hover .card{opacity:1}
-.card span{color:var(--ink);background:none;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;text-decoration-thickness:1px;transition:text-decoration-color .15s}
-.card:hover span,.card:focus-visible span{text-decoration-color:currentColor}
+/* sin cambios de opacidad al pasar el ratón */
+.names-list:hover a,.tag-list:hover a{opacity:1}
 
 /* portada: títulos pequeños, esparcidos por la pantalla y subrayados al pasar el ratón */
 .names-list{display:block;position:relative;flex:1;min-height:60vh;font-size:clamp(14px,1.15vw,17px);font-weight:400;line-height:1.2;letter-spacing:0;text-align:left}
@@ -222,20 +207,12 @@ h3{font-weight:700}
 /* los títulos aparecen cuando ya tienen su posición aleatoria */
 .names-list:not(.on) a{visibility:hidden}
 
-/* nombre dentro de un cuadradito claro para que se lea sobre cualquier foto */
-.card span{left:.7em;right:auto;bottom:.7em;padding:.45em .7em;background:var(--bg);color:var(--ink);line-height:1.2}
 
-/* cuadradito más estrecho y translúcido */
-.card span{padding:.45em .4em;background:color-mix(in srgb,var(--bg) 62%,transparent);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 
-/* nombre centrado en la foto */
-.card span{left:0;right:0;top:50%;bottom:auto;margin:0 auto;width:fit-content;max-width:calc(100% - 1.2em);transform:translateY(-50%);text-align:center}
 
 /* borde cuadrado azul alrededor de los títulos de la portada */
 .names-list a{border:1px solid var(--ink);padding:.4em .8em}
 
-/* borde azul en el cuadradito de los nombres de las galerías */
-.card span{border:1px solid var(--ink)}
 
 /* carrusel de fotos (Japan Photobook): flechas finas en el azul de la fuente */
 .carouselpage{grid-template-columns:1fr;align-content:center;justify-items:center}
@@ -250,14 +227,22 @@ h3{font-weight:700}
 .car-btn svg{display:block;width:clamp(14px,2.2vw,24px);height:auto}
 .car-count{grid-column:2;grid-row:2;text-align:center;font-size:12px;font-weight:600;margin-top:.8em}
 
-/* selector de idioma arriba a la derecha */
-.site-head{position:relative}
-.lang{position:absolute;right:var(--pad);top:calc(var(--pad) - .45em);font-size:13px;font-weight:600}
-.lang::after{content:"▾";position:absolute;right:.6em;top:50%;transform:translateY(-50%);pointer-events:none;font-size:11px}
-.lang select{appearance:none;-webkit-appearance:none;background:transparent;color:var(--ink);border:1px solid var(--ink);border-radius:0;font:inherit;text-transform:none;line-height:1.2;padding:.35em 1.9em .35em .7em;cursor:pointer}
-.lang select option{background:var(--bg);color:var(--ink)}
-:lang(zh){font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
-:lang(ja){font-family:"Helvetica Neue","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans CJK JP",sans-serif}
-
-/* About: sin hueco extra entre la foto y el texto */
-.intro{gap:0}
+/* galerías por sección (Objects / Modeling / Graphic): tira horizontal, fotos en blanco y negro
+   y el nombre del proyecto encima a la izquierda de cada foto (solo texto, sin recuadro ni márgenes) */
+.gallerypage{display:flex;flex-direction:column}
+.cards{
+  --cw:clamp(160px,17vw,280px);
+  display:flex;align-items:flex-end;gap:var(--pad);
+  margin:auto calc(var(--pad)*-1) 0 0;padding:clamp(30px,8vh,90px) var(--pad) 0 0;
+  overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-padding-inline:var(--pad);
+}
+.cards::-webkit-scrollbar{display:none}
+.card{flex:none;width:var(--cw);display:flex;flex-direction:column;align-items:flex-start;gap:.55em}
+.card span{display:block;margin:0;padding:0;border:0;background:none;font-size:12px;font-weight:600;line-height:1.2;
+  text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;text-decoration-thickness:1px;transition:text-decoration-color .15s}
+.card span::before{content:"\2022\00a0"}
+.card:hover span,.card:focus-visible span{text-decoration-color:currentColor}
+.card .ph{width:100%;aspect-ratio:2/3}
+.card:nth-child(even) .ph{aspect-ratio:9/10}
+.card img{filter:grayscale(1)}

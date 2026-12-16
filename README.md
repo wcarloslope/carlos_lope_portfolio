@@ -6,28 +6,30 @@ Web estática (HTML + CSS + JavaScript, sin dependencias ni compilación). Funci
 ```
 index.html        estructura general (cabecera, portada, About me)
 css/styles.css    estilos (colores en las primeras líneas: --bg, --ink)
-js/data.js        CONTENIDO: proyectos, textos EN/ES, palabras clave, fotos
-js/i18n.js        idiomas: inglés y español + lista de idiomas del selector
-js/i18n/*.js      traducciones: de, fr, zh, ja (se cargan al elegirlas)
-js/main.js        genera páginas, galerías, carrusel, selector de idioma y la portada con títulos que se mueven
+js/data.js        CONTENIDO: proyectos, textos EN/ES, palabras clave, fotos, posiciones
+js/main.js        genera páginas, galerías, carrusel y la portada con títulos que se mueven
 assets/img/       fotos
 ```
 
 ## Cómo se navega
 - **Portada:** títulos de proyecto en movimiento; clic abre el proyecto.
-- **Menú de abajo:** About me, Projects (todos menos el photobook) y Books (日本 photobook). Son galerías en blanco y negro.
-- **Idioma:** selector arriba a la derecha (English, Español, 中文, 日本語, Deutsch, Français). Se recuerda la elección.
+- **Menú de abajo:** About me, Objects, Modeling, Graphic (galerías en blanco y negro).
 - **Proyecto:** `back` (a su galería) y `next` (siguiente proyecto). Las palabras clave subrayadas abren la lista de proyectos que la comparten.
-- Cada vista tiene su propia dirección (`#nara-table`, `#projects`, `#tag-mdf`…), así que se pueden compartir enlaces directos.
+- Cada vista tiene su propia dirección (`#nara-table`, `#objects`, `#tag-mdf`…), así que se pueden compartir enlaces directos.
+
+## Pendiente: fotos del carrusel de 日本 photobook
+Añade estas dos fotos en `assets/img/` (JPG, ~1600 px de ancho):
+- `japan-carousel-2.jpg`
+- `japan-carousel-3.jpg`
+
+Si no son 3:2, cambia su proporción (ancho/alto) en el campo `car` del proyecto en `js/data.js`.
 
 ## Editar contenido
 Todo está en `js/data.js`: textos, `tags`, `cover` (foto de la galería), `images`/`layout` (composición de fotos) y `LANDING` (nombre en la portada).
+En las galerías horizontales, `coverPos` (encuadre, p. ej. `"6.5% 50%"`) y `coverAr` (proporción ancho/alto) ajustan cómo se recorta la foto de cada proyecto.
 
-## Traducciones
-- Textos largos de cada proyecto: EN y ES en `js/data.js`; DE, FR, ZH y JA en `js/i18n/<idioma>.js` (campo `p`).
-- Menús, About me y palabras clave: campos `ui` y `tags` de cada archivo de idioma.
-- Para añadir un idioma: crea `js/i18n/xx.js` con el mismo formato y añádelo a `LANGS` en `js/i18n.js`.
-- Las traducciones al chino, japonés, alemán y francés las he hecho yo: conviene que las revise un hablante nativo antes de presentarlas a clientes.
+## Texto en español oculto
+Ahora mismo el español está oculto pero conserva su hueco. Para mostrarlo, quita la clase `hide-es` de la etiqueta `<body>` en `index.html`.
 
 ## Publicar en GitHub Pages
 1. Crea un repositorio en GitHub y sube el contenido de esta carpeta (que `index.html` quede en la raíz):
